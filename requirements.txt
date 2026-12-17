@@ -1,0 +1,6 @@
+# Legacy Qiskit API used by the notebook (early 2023); does not work with Qiskit >= 1.0
+qiskit==0.41.0
+numpy<2
+matplotlib
+ipywidgets
+notebook
